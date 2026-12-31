@@ -1,10 +1,10 @@
 # CAPP 30250: Machine Learning for Public Policy 1
 
+**University of Chicago, Winter 2027**
+
 <p align="center">
   <img src="resources/course-logo.png" alt="CAPP 30250 course phoenix logo" width="280">
 </p>
-
-**University of Chicago, Winter 2027**
 
 Welcome to the CAPP 250 repository! This repository contains the code, notebooks, and datasets we'll use this quarter.
 
