@@ -6,7 +6,7 @@
 
 Welcome to the CAPP 250 repository! This repository contains the code, notebooks, and datasets we'll use this quarter.
 
-Canvas is the main course site for the syllabus, lecture slides, homework instructions, an. GitHub is our computational workspace.
+Canvas is the main course site for the syllabus, lecture slides, homework instructions, and other documents. GitHub is our computational workspace.
 
 ## Repository structure
 
